@@ -8,9 +8,9 @@
   {"cif": "B85626240", "hash": "sha256-9Ygz5irfEADVGbniXa8C0yByKAqBlQsgpY8eq52ZnV8=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa2048eadnq2019.crt"},
   {"cif": "B85626240", "hash": "sha256-FQMt4cmdQCswuDqY+pZEE1vzUPDRxVeIzX26InnQHho=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa2048eadq2019.crt"},
   {"cif": "B85626240", "hash": "sha256-R7Oi170IAniGIfN+axkm63nBN1diiums6iA0IA01Yuw=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa4096eaddvov2019.crt"},
-  {"cif": "B85626240", "hash": "sha256-LzeuJB84ZMLsAjEMyH1NZ0rw7GU9JJsIl+5bcRb3Qdk=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa4096eadevpsd22019.crt"},
-  {"cif": "B85626240", "hash": "sha256-7L40XHWLt/Tx/92mQrd65WEo9Qh4PeAns4PY3tGeZ6s=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa4096eadq2019.crt"},
-  {"cif": "B85626240", "hash": "sha256-OGzsrVWWmWmfE4nfN5/yLTrVr0PfFM/b66chiztinKQ=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa8192eaddvov2019.crt"},
-  {"cif": "B85626240", "hash": "sha256-FilcQsaV5goNVX7orokwuHKL86SUnb9xeEjuZaQDAZA=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa8192eadevpsd22019.crt"},
+  {"cif": "B85626240", "hash": "sha256-v8lfCHXoXFDen3Pe2vZXVucGyy0yk89yFnmYl4qpD8g=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa4096eadevpsd22019.crt"},
+  {"cif": "B85626240", "hash": "sha256-F1cd8LsKvtq4NpPGy6ylZTNx8OSZQBzQc3UXK/JDOxE=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa4096eadq2019.crt"},
+  {"cif": "B85626240", "hash": "sha256-qikCYwiMi5L80NNhpfPy2oGQ24p40nU6ByEi7pYVyUA=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa8192eaddvov2019.crt"},
+  {"cif": "B85626240", "hash": "sha256-Mceino3HS8zC/g2WWhfgOcPsVTj/VKjQGftdpshUt0g=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa8192eadevpsd22019.crt"},
   {"cif": "B85626240", "hash": "sha256-eDk34YpXm1Y3fWS46Ow+CLQENQHeChVZofRx7UiIPqw=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa8192eadq2019.crt"}
 ]
