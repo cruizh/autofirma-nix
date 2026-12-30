@@ -12,5 +12,5 @@
   {"cif": "B85626240", "hash": "sha256-F1cd8LsKvtq4NpPGy6ylZTNx8OSZQBzQc3UXK/JDOxE=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa4096eadq2019.crt"},
   {"cif": "B85626240", "hash": "sha256-qikCYwiMi5L80NNhpfPy2oGQ24p40nU6ByEi7pYVyUA=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa8192eaddvov2019.crt"},
   {"cif": "B85626240", "hash": "sha256-Mceino3HS8zC/g2WWhfgOcPsVTj/VKjQGftdpshUt0g=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa8192eadevpsd22019.crt"},
-  {"cif": "B85626240", "hash": "sha256-eDk34YpXm1Y3fWS46Ow+CLQENQHeChVZofRx7UiIPqw=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa8192eadq2019.crt"}
+  {"cif": "B85626240", "hash": "sha256-/MXEQDgmydogxG2Yz6pUzIkijopC9jyiXYC/8/UEiYU=", "url": "https://ca.eadtrust.eu/eadtrust-root-rsa8192eadq2019.crt"}
 ]
